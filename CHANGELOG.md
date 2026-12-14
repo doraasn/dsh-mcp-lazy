@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-14
+
+### Fixed
+
+- **Peer ranges accept the `0.3.0-rc` harness line.** They read
+  `^0.1.5-rc.1 || ^0.2.0-rc.1`, which a `0.3.0-rc` runtime does not satisfy, so the harness
+  refused to load the bundle. Both harness-synced peers now read
+  `^0.1.5-rc.1 || ^0.2.0-rc.1 || ^0.3.0-rc.1` in `peerDependencies` and `devDependencies`,
+  covering the `0.3.0-rc` line through `0.3.0-rc.2` (`package.json`).
+
+  `test/unit/peer-ranges.test.ts` now lists `0.3.0-rc.1` and `0.3.0-rc.2` among the versions
+  those ranges must accept.
+
 ## [0.4.1] - 2026-10-03
 
 ### Fixed
@@ -651,7 +664,8 @@ fail first — and fixed before this release:
   heavily cannot flood the model's context through an error message
   (`src/connection.ts`).
 
-[Unreleased]: https://github.com/wings1848/dsh-mcp-lazy/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/wings1848/dsh-mcp-lazy/compare/v0.4.2...HEAD
+[0.4.2]: https://github.com/wings1848/dsh-mcp-lazy/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/wings1848/dsh-mcp-lazy/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/wings1848/dsh-mcp-lazy/compare/v0.3.3...v0.4.0
 [0.3.3]: https://github.com/wings1848/dsh-mcp-lazy/compare/v0.3.2...v0.3.3

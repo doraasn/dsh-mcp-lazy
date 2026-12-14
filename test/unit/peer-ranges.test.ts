@@ -53,8 +53,22 @@ const pkg = JSON.parse(
  * covered by the installed-version direction alone.
  */
 const SUPPORTED: Record<string, string[]> = {
-  '@deepseek-ai/dsh-tools': ['0.1.5-rc.1', '0.1.5-rc.3', '0.2.0-rc.1', '0.2.0-rc.2'],
-  '@deepseek-ai/dsh-subprocess': ['0.1.5-rc.1', '0.1.5-rc.3', '0.2.0-rc.1', '0.2.0-rc.2'],
+  '@deepseek-ai/dsh-tools': [
+    '0.1.5-rc.1',
+    '0.1.5-rc.3',
+    '0.2.0-rc.1',
+    '0.2.0-rc.2',
+    '0.3.0-rc.1',
+    '0.3.0-rc.2',
+  ],
+  '@deepseek-ai/dsh-subprocess': [
+    '0.1.5-rc.1',
+    '0.1.5-rc.3',
+    '0.2.0-rc.1',
+    '0.2.0-rc.2',
+    '0.3.0-rc.1',
+    '0.3.0-rc.2',
+  ],
 }
 
 /** Every `@deepseek-ai` peer declared in `package.json`. */

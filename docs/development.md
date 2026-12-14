@@ -145,11 +145,12 @@ hours old. Neither of those is what makes a local checkout match the running har
 ## Which harness versions are supported
 
 The peer ranges for `@deepseek-ai/dsh-tools` and `@deepseek-ai/dsh-subprocess` read
-`^0.1.5-rc.1 || ^0.2.0-rc.1`. The two packages are versioned with the harness, and every
-supported `0.x` line needs its own clause: a prerelease of one line does not satisfy a caret
-range anchored on another, so `0.2.0-rc.2` fails `^0.1.5-rc.1` outright. As of this writing
-the range covers the `0.1.5-rc` line and the `0.2.0-rc` line through `0.2.0-rc.2`; harness
-`alpha` builds are not covered.
+`^0.1.5-rc.1 || ^0.2.0-rc.1 || ^0.3.0-rc.1`. The two packages are versioned with the
+harness, and every supported `0.x` line needs its own clause: a prerelease of one line does
+not satisfy a caret range anchored on another, so `0.2.0-rc.2` fails `^0.1.5-rc.1` outright.
+As of this writing the range covers the `0.1.5-rc` line, the `0.2.0-rc` line through
+`0.2.0-rc.2`, and the `0.3.0-rc` line through `0.3.0-rc.2`; harness `alpha` builds are not
+covered.
 
 `test/unit/peer-ranges.test.ts` holds that claim in both directions: it fails when a range
 narrows below a version this plugin says it supports, and again when the installed harness

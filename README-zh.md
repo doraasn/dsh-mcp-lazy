@@ -49,8 +49,8 @@ node scripts/measure-token-savings.mjs --npx <你的服务器>
 dsh plugin --profile <你的profile> add dsh-mcp-lazy
 ```
 
-兼容 DeepSeek Harness 的 `0.1.5-rc` 与 `0.2.0-rc` 系列（实测到 `0.2.0-rc.2`），包里的 peer
-版本范围就是这份声明。
+兼容 DeepSeek Harness 的 `0.1.5-rc`、`0.2.0-rc` 与 `0.3.0-rc` 系列（实测到 `0.3.0-rc.2`），
+包里的 peer 版本范围就是这份声明。
 
 这条命令会把包装进 profile 并登记它的 bundle patch，后者插入 `mcp-lazy` 这一行。然后在 profile 的
 `cordis.patch.yml` 里填服务器：
