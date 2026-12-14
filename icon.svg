@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MCP">
+  <g transform="translate(18 18) scale(0.88) translate(-18 -18)">
+    <rect x="7" y="7" width="22" height="22" rx="6" fill="url(#mcp-body)" />
+    <path d="M12 14.5h12M12 19h8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+  </g>
+  <defs>
+    <linearGradient id="mcp-body" x1="9" y1="8" x2="27" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#63A6FF" />
+      <stop offset="1" stop-color="#145AF3" />
+    </linearGradient>
+  </defs>
+</svg>

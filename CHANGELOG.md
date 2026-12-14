@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.4.2] - 2026-12-14
 
+### Added
+
+- **Plugin-box packaging metadata.** `icon.svg`, a `./icon` export, and a no-op
+  `lib/client.js` (the gateway is host-only and registers no browser UI) so the
+  package can be listed and installed from the plugin box.
+
 ### Fixed
 
 - **Peer ranges accept the `0.3.0-rc` harness line.** They read

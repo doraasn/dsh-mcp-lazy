@@ -13,7 +13,11 @@
       "types": "./lib/index.d.ts",
       "default": "./lib/index.js"
     },
+    "./client": {
+      "default": "./lib/client.js"
+    },
     "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.svg",
     "./package.json": "./package.json",
     "./adopt": {
       "types": "./lib/adopt.d.ts",
@@ -25,6 +29,7 @@
     "src",
     "scripts",
     "cordis.patch.yml",
+    "icon.svg",
     "CHANGELOG.md",
     "README.md",
     "README-zh.md",
@@ -98,6 +103,9 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
     }
   }
 }
